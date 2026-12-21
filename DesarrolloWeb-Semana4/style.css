@@ -1,0 +1,185 @@
+/* ===== Paleta del proyecto ===== */
+:root {
+    --azul: #2b5fab;
+    --marino: #16325c;
+    --cielo: #eaf1fb;
+    --menta: #1fa38a;
+    --texto: #1f2937;
+}
+
+/* ===== Base ===== */
+body {
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--marino);
+}
+
+a {
+    color: var(--azul);
+}
+
+/* ===== Cabecera y menú ===== */
+.barra-principal {
+    background-color: var(--marino);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.barra-principal .nav-link {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+}
+
+.barra-principal .nav-link:hover,
+.barra-principal .nav-link:focus {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.titulo-sitio {
+    background-color: var(--azul);
+}
+
+.titulo-sitio h1,
+.titulo-sitio h2,
+.titulo-sitio h3 {
+    color: #ffffff;
+}
+
+.autor {
+    margin-top: 1rem;
+    opacity: 0.9;
+}
+
+/* ===== Secciones ===== */
+.seccion {
+    padding: 4rem 0;
+    scroll-margin-top: 60px;
+}
+
+.seccion-clara {
+    background-color: var(--cielo);
+}
+
+.titulo-seccion {
+    margin-bottom: 2rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 4px solid var(--menta);
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.texto-centrado {
+    max-width: 700px;
+}
+
+/* ===== Botones ===== */
+.btn-proyecto {
+    background-color: var(--azul);
+    border-color: var(--azul);
+    color: #ffffff;
+    border-radius: 50px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.btn-proyecto:hover,
+.btn-proyecto:focus {
+    background-color: var(--marino);
+    border-color: var(--marino);
+    color: #ffffff;
+}
+
+.btn-outline-proyecto {
+    background-color: transparent;
+    border: 2px solid var(--azul);
+    color: var(--azul);
+    border-radius: 50px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.btn-outline-proyecto:hover,
+.btn-outline-proyecto:focus {
+    background-color: var(--azul);
+    color: #ffffff;
+}
+
+/* ===== Imagen y video ===== */
+.imagen-proyecto {
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(22, 50, 92, 0.2);
+}
+
+.marco-video {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(22, 50, 92, 0.2);
+}
+
+/* ===== Tarjetas de servicios ===== */
+.tarjeta {
+    border: none;
+    border-top: 5px solid var(--menta);
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(22, 50, 92, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(22, 50, 92, 0.2);
+}
+
+/* ===== Formulario ===== */
+.formulario {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(22, 50, 92, 0.12);
+}
+
+.formulario .form-control:focus {
+    border-color: var(--azul);
+    box-shadow: 0 0 0 0.2rem rgba(43, 95, 171, 0.25);
+}
+
+/* ===== Aside y pie de página ===== */
+.aviso {
+    background-color: var(--menta);
+    color: #ffffff;
+}
+
+.aviso h2 {
+    color: #ffffff;
+}
+
+.pie {
+    background-color: var(--marino);
+    font-size: 0.9rem;
+}
+
+/* ===== Diseño responsivo (celulares) ===== */
+@media (max-width: 576px) {
+    .titulo-sitio h1 {
+        font-size: 2.2rem;
+    }
+
+    .titulo-sitio h2 {
+        font-size: 1.1rem;
+    }
+
+    .seccion {
+        padding: 2.5rem 0;
+    }
+
+    .titulo-seccion {
+        font-size: 1.5rem;
+    }
+
+    .btn-lg {
+        width: 100%;
+    }
+}
